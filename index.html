@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Дөңгөлөк Jackpot — Байлото</title>
+<meta name="claude:search" content="Colorful mobile prelanding page for Dөңгөлөк Jackpot, a new wheel lottery from Bayloto, Kyrgyzstan. Shows a spinning numbered prize wheel, draws every 2 minutes, payout multipliers, jackpot up to 200,000 som, how to play and a sign-up button. Russian and Kyrgyz switch.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg1:#2a0a6e;--bg2:#0b1a7a;--bg3:#050c3a;--text:#fff;--muted:#c9d2ff;
+--gold:#ffc928;--red:#ff3b4e;--blue:#2b8cff;--green:#1fd17a;--pink:#ff4fd8;--cyan:#22e0ff;--ink:#2a1a00;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;overflow-x:hidden;
+background:radial-gradient(ellipse at 15% 0,rgba(255,79,216,.35),transparent 45%),radial-gradient(ellipse at 90% 25%,rgba(34,224,255,.28),transparent 45%),linear-gradient(180deg,var(--bg1),var(--bg2) 45%,var(--bg3))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,12,60,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.12)}
+header>div{max-width:480px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px;background:linear-gradient(90deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lang button{background:none;border:1px solid rgba(255,255,255,.4);color:var(--muted);padding:5px 11px;border-radius:14px;font-weight:700;cursor:pointer;font-family:inherit}
+.lang button.on{background:linear-gradient(90deg,var(--gold),#ff9f1c);border-color:transparent;color:var(--ink)}
+.wrap{max-width:480px;margin:0 auto;padding:8px 20px 32px;position:relative}
+.hero{text-align:center;position:relative;padding-top:18px}
+.badge{display:inline-block;background:linear-gradient(90deg,var(--red),var(--pink));padding:6px 16px;border-radius:8px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.6px;transform:rotate(-3deg);box-shadow:0 4px 14px rgba(255,59,78,.5)}
+h1{margin:12px 0 0;font-size:46px;line-height:1;font-weight:800;background:linear-gradient(180deg,#fff2a8,var(--gold) 55%,#ff8a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #7a2d00)}
+.jp{display:inline-block;margin-top:6px;font-size:26px;font-weight:800;letter-spacing:1px;color:#fff;background:linear-gradient(90deg,var(--blue),var(--cyan));padding:2px 16px;border-radius:10px;transform:rotate(2deg);box-shadow:0 4px 14px rgba(43,140,255,.5)}
+.sub{color:var(--muted);margin:14px 0 0;font-size:16px}
+.wheelbox{position:relative;width:min(320px,84vw);aspect-ratio:1;margin:22px auto 8px}
+.wheelbox:before{content:"";position:absolute;inset:-14%;background:radial-gradient(circle,rgba(255,201,40,.55),transparent 65%);z-index:0}
+.wheelbox svg{position:relative;z-index:1;width:100%;height:100%;overflow:visible}
+.rot{transform-origin:150px 150px;animation:spin 16s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.conf{position:absolute;width:9px;height:16px;border-radius:2px;opacity:.9;animation:fall linear infinite;z-index:0}
+@keyframes fall{from{transform:translateY(-30px) rotate(0)}to{transform:translateY(560px) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.rot,.conf,.cta{animation:none!important}}
+.jackbar{margin:18px 0 18px;text-align:center;font-weight:800;font-size:19px;padding:14px;border-radius:16px;color:var(--ink);background:linear-gradient(90deg,#ffe36b,var(--gold),#ff9f1c);box-shadow:0 0 0 3px rgba(255,255,255,.5),0 10px 30px rgba(255,159,28,.45)}
+.cta{display:block;text-align:center;text-decoration:none;background:linear-gradient(#5dff9f,var(--green));color:#023a1d;font-weight:800;font-size:20px;padding:17px;border-radius:16px;box-shadow:0 6px 0 #0a8a4d,0 14px 30px rgba(31,209,122,.4);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 0}
+.chip{border-radius:18px;padding:16px 12px;text-align:center}
+.chip b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.chip span{font-size:13px;opacity:.95}
+.c1{background:linear-gradient(135deg,#ff3b4e,#ff7a45)}
+.c2{background:linear-gradient(135deg,#2b8cff,#22e0ff)}
+.c3{background:linear-gradient(135deg,#a24bff,#ff4fd8)}
+.c4{background:linear-gradient(135deg,#12b868,#9be22e)}
+h2{font-size:24px;margin:36px 0 14px;font-weight:800}
+.rate{display:flex;align-items:center;gap:14px;border-radius:16px;padding:14px 16px;margin-bottom:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.rate .x{flex:none;min-width:74px;text-align:center;font-size:28px;font-weight:800;padding:8px 6px;border-radius:12px}
+.rate small{display:block;color:var(--muted);margin-top:2px}
+.r1 .x{background:var(--red)}.r2 .x{background:var(--blue)}.r3 .x{background:var(--green);color:#023a1d}
+.step{display:flex;gap:14px;align-items:center;border-radius:16px;padding:14px;margin-bottom:12px;background:rgba(255,255,255,.08)}
+.step i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--ink)}
+.step:nth-of-type(1) i{background:var(--gold)}.step:nth-of-type(2) i{background:var(--cyan)}.step:nth-of-type(3) i{background:var(--pink)}
+.box{border-radius:20px;padding:20px;margin-top:12px}
+.box h3{margin:0 0 8px;font-size:20px}.box p{margin:0;line-height:1.5}
+.jbox{background:linear-gradient(135deg,#7b2ff7,#ff4fd8);box-shadow:0 10px 30px rgba(123,47,247,.45)}
+.tbox{background:linear-gradient(135deg,#0b6bff,#22e0ff);box-shadow:0 10px 30px rgba(11,107,255,.4)}
+.legal{margin-top:30px;color:var(--muted);font-size:12px;line-height:1.5;text-align:center}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1761960691732700');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1761960691732700&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<header><div><div class="logo">Байлото</div>
+  <div class="lang"><button id="ru" class="on">RU</button> <button id="ky">KY</button></div></div></header>
+
+<div class="wrap">
+  <section class="hero">
+    <span class="badge" data-k="badge"></span>
+    <h1>Дөңгөлөк</h1>
+    <div class="jp">JACKPOT</div>
+    <p class="sub" data-k="sub"></p>
+    <div class="wheelbox" id="wb"></div>
+  </section>
+
+  <div class="jackbar" data-k="jack"></div>
+  <a class="cta" data-k="cta"></a>
+
+  <div class="chips">
+    <div class="chip c1"><b data-k="a1"></b><span data-k="a1l"></span></div>
+    <div class="chip c2"><b data-k="a2"></b><span data-k="a2l"></span></div>
+    <div class="chip c3"><b>×18</b><span data-k="a3l"></span></div>
+    <div class="chip c4"><b>24/7</b><span data-k="a4l"></span></div>
+  </div>
+
+  <h2 data-k="how"></h2>
+  <div class="step"><i>1</i><span data-k="s1"></span></div>
+  <div class="step"><i>2</i><span data-k="s2"></span></div>
+  <div class="step"><i>3</i><span data-k="s3"></span></div>
+
+  <div class="box jbox"><h3 data-k="jt"></h3><p data-k="jx"></p></div>
+
+  <a class="cta" style="margin-top:26px" data-k="cta"></a>
+  <p class="legal" data-k="legal"></p>
+</div>
+
+<script>
+var OFFER = "https://click.bayloto.kg/HVxdWK6b?fbclid={fbclid}&creative_id={{ad.id}}&utm_campaign={{campaign.name}}&utm_source={{site_source_name}}&utm_placement={{placement}}&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&adset_name={{adset.name}}&pixel=1761960691732700&ad_name={{ad.name}}";
+var T = {
+ ru:{badge:"Новая игра",sub:"Колесо удачи: тираж каждые 2 минуты",jack:"🏆 Джекпот до 200 000 сом",cta:"Регистрация →",
+  a1:"1 сом",a1l:"минимальная ставка",a2:"2 мин",a2l:"между тиражами",a3l:"за угаданное число",a4l:"тиражи без перерывов",
+  how:"Как играть",s1:"Выберите цену билета: от 1 до 100 сом",s2:"Поставьте фишки на число (0–18) или сектор колеса",s3:"Дождитесь остановки колеса — выигрыш сразу на баланс",
+  jt:"Накопительный джекпот",jx:"Копится с каждого тиража с тройным шансом на победу и растёт, пока не выпадет.",
+  legal:"Байлото — профессиональная лотерея Кыргызстана. Оператор — ОсОО «ГЛП». 18+"},
+ ky:{badge:"Жаңы оюн",sub:"Ийгилик дөңгөлөгү: ар 2 мүнөттө тираж",jack:"🏆 Джекпот 200 000 сомго чейин",cta:"Катталуу →",
+  a1:"1 сом",a1l:"минималдуу ставка",a2:"2 мүн",a2l:"тираждар ортосунда",a3l:"тапкан санга",a4l:"тыныгуусуз тираждар",
+  how:"Кантип ойнойбуз",s1:"Билеттин баасын тандаңыз: 1ден 100 сомго чейин",s2:"Фишкаларды санга (0–18) же дөңгөлөктүн секторуна коюңуз",s3:"Дөңгөлөк токтогуча күтүңүз — утуш дароо балансыңызга түшөт",
+  jt:"Топтолуучу джекпот",jx:"Ар бир тираждан топтолуп, үч эсе утуш мүмкүнчүлүгү менен чыкканга чейин өсө берет.",
+  legal:"Байлото — Кыргызстандын профессионалдык лотереясы. Оператор — «ГЛП» ЖЧК. 18+"}
+};
+function setLang(l){
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-k]").forEach(function(e){e.textContent=T[l][e.dataset.k]});
+  document.querySelectorAll(".cta").forEach(function(a){a.href=OFFER});
+  document.getElementById("ru").classList.toggle("on",l==="ru");
+  document.getElementById("ky").classList.toggle("on",l==="ky");
+}
+document.getElementById("ru").onclick=function(){setLang("ru")};
+document.getElementById("ky").onclick=function(){setLang("ky")};
+setLang("ru");
+document.querySelectorAll(".cta").forEach(function(a){
+  a.addEventListener("click", function(){ if(window.fbq) fbq("track","Contact"); });
+});
+
+// Колесо 0–18
+(function(){
+  var n=19,a=2*Math.PI/n,cx=150,cy=150,R=140,s="";
+  var cols=["#e8262f","#ffc928","#1d6ff2","#ff4fd8","#1fd17a","#8a3ffc","#ff8a00"];
+  for(var i=0;i<n;i++){
+    var a0=i*a-Math.PI/2-a/2,a1=a0+a,
+        x0=cx+R*Math.cos(a0),y0=cy+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1),
+        c=i===0?"#12b868":cols[(i-1)%cols.length],
+        am=(a0+a1)/2,tx=cx+108*Math.cos(am),ty=cy+108*Math.sin(am),rot=am*180/Math.PI+90,
+        dark=(c==="#ffc928"||c==="#1fd17a"||c==="#ff8a00")?"#2a1a00":"#fff";
+    s+='<path d="M'+cx+','+cy+' L'+x0.toFixed(1)+','+y0.toFixed(1)+' A'+R+','+R+' 0 0 1 '+x1.toFixed(1)+','+y1.toFixed(1)+' Z" fill="'+c+'" stroke="#fff" stroke-width="1.5"/>'+
+       '<text x="'+tx.toFixed(1)+'" y="'+ty.toFixed(1)+'" fill="'+dark+'" font-size="17" font-weight="800" text-anchor="middle" dominant-baseline="central" transform="rotate('+rot.toFixed(1)+' '+tx.toFixed(1)+' '+ty.toFixed(1)+')">'+i+'</text>';
+  }
+  document.getElementById("wb").innerHTML=
+   '<svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="148" fill="none" stroke="#ffc928" stroke-width="10"/><circle cx="150" cy="150" r="143" fill="none" stroke="#fff" stroke-width="4"/>'+
+   '<g class="rot">'+s+'</g>'+
+   '<circle cx="150" cy="150" r="34" fill="#fff" stroke="#ffc928" stroke-width="5"/><text x="150" y="151" font-size="34" font-weight="800" fill="#2a0a6e" text-anchor="middle" dominant-baseline="central">6</text>'+
+   '<path d="M150 4 L136 -22 L164 -22 Z" fill="#fff" stroke="#ff3b4e" stroke-width="4" stroke-linejoin="round"/></svg>';
+  var cc=["#ffc928","#ff4fd8","#22e0ff","#1fd17a","#ff3b4e"],h="";
+  for(var k=0;k<16;k++){var d=document.createElement("i");d.className="conf";
+    d.style.cssText="left:"+(Math.random()*96)+"%;top:0;background:"+cc[k%5]+";animation-duration:"+(6+Math.random()*7)+"s;animation-delay:-"+(Math.random()*10)+"s";
+    document.querySelector(".hero").appendChild(d);}
+})();
+</script>
+<!-- Keitaro click tracking -->
+<span id="91800b07-6978-adb4-ec6c-a004d76bf5dc"></span>
+<script type="application/javascript">
+document.getElementById('91800b07-6978-adb4-ec6c-a004d76bf5dc').innerHTML = '<a href="https://click.bayloto.kg/HVxdWK6b?&se_referrer=' + encodeURIComponent(document.referrer) + '&default_keyword=' + encodeURIComponent(document.title) + '&'+window.location.search.replace('?', '&')+'">Link</a>';
+</script>
+</body>
+</html>
