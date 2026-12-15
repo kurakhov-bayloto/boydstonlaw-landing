@@ -15,7 +15,7 @@ body{margin:0;color:var(--text);font-family:"Montserrat",system-ui,-apple-system
 background:radial-gradient(ellipse at 15% 0,rgba(255,79,216,.35),transparent 45%),radial-gradient(ellipse at 90% 25%,rgba(34,224,255,.28),transparent 45%),linear-gradient(180deg,var(--bg1),var(--bg2) 45%,var(--bg3))}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,12,60,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.12)}
 header>div{max-width:480px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:22px;background:linear-gradient(90deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{display:block;height:28px;width:auto}
 .lang button{background:none;border:1px solid rgba(255,255,255,.4);color:var(--muted);padding:5px 11px;border-radius:14px;font-weight:700;cursor:pointer;font-family:inherit}
 .lang button.on{background:linear-gradient(90deg,var(--gold),#ff9f1c);border-color:transparent;color:var(--ink)}
 .wrap{max-width:480px;margin:0 auto;padding:8px 20px 32px;position:relative}
@@ -76,7 +76,7 @@ src="https://www.facebook.com/tr?id=1761960691732700&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 <body>
-<header><div><div class="logo">Байлото</div>
+<header><div><img class="logo" src="wordmark.png" alt="Байлото">
   <div class="lang"><button id="ru" class="on">RU</button> <button id="ky">KY</button></div></div></header>
 
 <div class="wrap">
